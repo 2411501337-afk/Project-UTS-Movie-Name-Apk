@@ -16,7 +16,7 @@ public class ReviewSummaryFragment extends Fragment {
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         SharedPreferences prefs = requireActivity()
-                .getSharedPreferences("MOVIE_DATA", Context.MODE_PRIVATE);
+                .getSharedPreferences("USER_DATA", Context.MODE_PRIVATE);
 
         int jumlah    = prefs.getInt("jumlah_ulasan", 0);
         int totalSkor = prefs.getInt("total_skor", 0);

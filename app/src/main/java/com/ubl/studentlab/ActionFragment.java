@@ -17,16 +17,19 @@ public class ActionFragment extends Fragment {
 
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
-        SharedPreferences prefs = requireActivity()
-                .getSharedPreferences("MOVIE_DATA", Context.MODE_PRIVATE);
 
-        String nama  = prefs.getString("nama",  "–");
-        String email = prefs.getString("email", "–");
-        String judul = prefs.getString("judul", "–");
-        String genre = prefs.getString("genre", "–");
-        String skor  = prefs.getString("skor",  "–");
-        String kesan = prefs.getString("kesan", "–");
+        // AMBIL DATA DARI SHAREDPREFERENCES - HARUS "USER_DATA"
+        SharedPreferences prefs = getActivity()
+                .getSharedPreferences("USER_DATA", Context.MODE_PRIVATE);
 
+        String nama  = prefs.getString("nama",  "-");
+        String email = prefs.getString("email", "-");
+        String judul = prefs.getString("judul", "-");
+        String genre = prefs.getString("genre", "-");
+        String skor  = prefs.getString("skor",  "-");
+        String kesan = prefs.getString("kesan", "-");
+
+        // PESAN YANG AKAN DIBAGIKAN
         String pesan = "🎬 Movie Review\n"
                 + "Film  : " + judul  + "\n"
                 + "Nama  : " + nama   + "\n"

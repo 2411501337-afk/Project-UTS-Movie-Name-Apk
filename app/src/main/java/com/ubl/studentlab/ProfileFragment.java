@@ -44,4 +44,4 @@ public class ProfileFragment extends Fragment {
         ((TextView) view.findViewById(R.id.tvKesan))
                 .setText(kesan);
     }
-} 
+}
