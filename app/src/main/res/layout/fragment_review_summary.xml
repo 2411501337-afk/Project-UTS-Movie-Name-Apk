@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/fragment_summary_bg"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📊 Fragment — Review Summary"
+        android:textColor="#1A5C8A"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:layout_marginBottom="6dp"/>
+
+    <TextView
+        android:id="@+id/tvRataRata"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Skor rata-rata kamu: –"
+        android:textColor="#1A5C8A"
+        android:textSize="13sp"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:id="@+id/tvBintang"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="★★★★☆"
+        android:textColor="#F59E0B"
+        android:textSize="22sp"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:id="@+id/tvJumlahUlasan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dari 0 ulasan tersimpan"
+        android:textColor="#2E6BA8"
+        android:textSize="12sp"/>
+
+</LinearLayout>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/card_bg"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/ivAvatar"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_gravity="center_horizontal"
+        android:src="@drawable/movie_banner_png"
+        android:background="#4A7FC1"
+        android:padding="8dp"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvJudul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#1A3A5C"
+        android:text="–"/>
+
+    <TextView
+        android:id="@+id/tvOleh"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:textSize="13sp"
+        android:textColor="#4A7FC1"
+        android:layout_marginBottom="12dp"
+        android:text="oleh –"/>
+
+    <View android:layout_width="match_parent" android:layout_height="0.5dp"
+        android:background="#B3CDE8" android:layout_marginBottom="8dp"/>
+
+    <LinearLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal"
+        android:layout_marginBottom="6dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Genre"
+            android:textColor="#6A93BE" android:textSize="13sp"/>
+        <TextView android:id="@+id/tvGenre" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="–"
+            android:textColor="#1A3A5C" android:textSize="13sp"
+            android:background="@drawable/badge_bg" android:paddingHorizontal="10dp"
+            android:paddingVertical="3dp"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal"
+        android:layout_marginBottom="6dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Rating"
+            android:textColor="#6A93BE" android:textSize="13sp"/>
+        <TextView android:id="@+id/tvRating" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="–"
+            android:textColor="#1A3A5C" android:textSize="13sp"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal"
+        android:layout_marginBottom="6dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Kategori"
+            android:textColor="#6A93BE" android:textSize="13sp"/>
+        <TextView android:id="@+id/tvKategori" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="–"
+            android:textColor="#1A3A5C" android:textSize="13sp"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Email"
+            android:textColor="#6A93BE" android:textSize="13sp"/>
+        <TextView android:id="@+id/tvEmail" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="–"
+            android:textColor="#1A3A5C" android:textSize="13sp"/>
+    </LinearLayout>
+
+    <!-- Kesan -->
+    <View android:layout_width="match_parent" android:layout_height="0.5dp"
+        android:background="#B3CDE8" android:layout_marginVertical="10dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="✅ Kesan" android:textColor="#2E6BA8" android:textSize="13sp"
+        android:textStyle="bold" android:layout_marginBottom="6dp"/>
+
+    <TextView android:id="@+id/tvKesan" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:text="–"
+        android:textColor="#1A4A7A" android:textSize="12sp"
+        android:background="@drawable/badge_bg" android:paddingHorizontal="10dp"
+        android:paddingVertical="4dp"/>
+
+</LinearLayout>

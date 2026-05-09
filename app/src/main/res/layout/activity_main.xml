@@ -1,107 +1,337 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:orientation="vertical"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:padding="16dp"
-    android:fitsSystemWindows="true">
+    android:background="@drawable/bg_gradient"
+    android:fillViewport="true">
 
-    <ImageView
-        android:id="@+id/imageView"
-        android:layout_width="match_parent"
-        android:layout_height="100dp"
-        app:srcCompat="@drawable/bl_logo" />
-
-    <TextView
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Student Registration Form"
-        android:textAlignment="center"
-        android:textSize="18sp"
-        android:textStyle="bold"
-        android:layout_marginBottom="10dp" />
+        android:orientation="vertical">
 
-    <EditText
-        android:id="@+id/txt_fullname"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Enter Fullname" />
-
-    <EditText
-        android:id="@+id/txt_password"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Enter Password"
-        android:inputType="textPassword" />
-
-    <EditText
-        android:id="@+id/txt_email"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Enter Email"
-        android:inputType="textEmailAddress" />
-
-    <EditText
-        android:id="@+id/txt_address"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Enter Address" />
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Jurusan"
-        android:layout_marginTop="10dp"/>
-
-    <Spinner
-        android:id="@+id/sp_jurusan"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content" />
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Semester"
-        android:layout_marginTop="10dp"/>
-    <RadioGroup
-        android:id="@+id/rg_semester"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content">
-        <RadioButton
-            android:id="@+id/rb_genap"
-            android:layout_width="wrap_content"
+        <!-- HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Genap 2025/2026" />
-        <RadioButton
-            android:id="@+id/rb_gasal"
-            android:layout_width="wrap_content"
+            android:background="#4A7FC1"
+            android:padding="20dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🎬 Movie Review App"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Isi form ulasan film kamu!"
+                android:textColor="#D0E8FF"
+                android:textSize="13sp"
+                android:layout_marginTop="2dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Gasal 2025/2026" />
-    </RadioGroup>
+            android:orientation="vertical"
+            android:padding="16dp">
 
-    <CheckBox
-        android:id="@+id/cb_agree"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="10dp"
-        android:text="Saya menyetujui data yang diinput" />
+            <!-- CARD: INFO KAMU -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_bg"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp">
 
-    <Button
-        android:id="@+id/btn_register"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Register"
-        android:backgroundTint="#5C4B9B"
-        android:layout_marginTop="10dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="👤  INFO KAMU"
+                    android:textColor="#2E6BA8"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"/>
 
-    <TextView
-        android:id="@+id/tv_result"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="15dp"
-        android:padding="10dp"
-        android:background="#F0F0F0"
-        android:text="Hasil akan muncul di sini" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="NAMA LENGKAP"
+                    android:textColor="#6A93BE"
+                    android:textSize="10sp"/>
 
-</LinearLayout>
+                <EditText
+                    android:id="@+id/etNama"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Masukkan nama lengkap"
+                    android:inputType="textPersonName"
+                    android:textColor="#1A3A5C"
+                    android:textColorHint="#A0B8D0"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="EMAIL"
+                    android:textColor="#6A93BE"
+                    android:textSize="10sp"
+                    android:layout_marginTop="8dp"/>
+
+                <EditText
+                    android:id="@+id/etEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="contoh@email.com"
+                    android:inputType="textEmailAddress"
+                    android:textColor="#1A3A5C"
+                    android:textColorHint="#A0B8D0"/>
+
+            </LinearLayout>
+
+            <!-- CARD: DETAIL FILM -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_bg"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🎬  DETAIL FILM"
+                    android:textColor="#2E6BA8"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="JUDUL FILM"
+                    android:textColor="#6A93BE"
+                    android:textSize="10sp"/>
+
+                <EditText
+                    android:id="@+id/etJudul"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Masukkan judul film"
+                    android:inputType="text"
+                    android:textColor="#1A3A5C"
+                    android:textColorHint="#A0B8D0"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="GENRE (SPINNER)"
+                    android:textColor="#6A93BE"
+                    android:textSize="10sp"
+                    android:layout_marginTop="8dp"/>
+
+                <Spinner
+                    android:id="@+id/spinnerGenre"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/spinner_bg"
+                    android:padding="8dp"
+                    android:layout_marginTop="4dp"/>
+
+            </LinearLayout>
+
+            <!-- CARD: RATING -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_bg"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⭐  RATING KAMU"
+                    android:textColor="#2E6BA8"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"/>
+
+                <RadioGroup
+                    android:id="@+id/rgRating"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/rb1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="1–3\nKurang"
+                        android:textColor="#2E5C8A"
+                        android:textSize="11sp"
+                        android:layout_marginEnd="8dp"/>
+
+                    <RadioButton
+                        android:id="@+id/rb2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="4–7\nOke"
+                        android:textColor="#2E5C8A"
+                        android:textSize="11sp"
+                        android:layout_marginEnd="8dp"/>
+
+                    <RadioButton
+                        android:id="@+id/rb3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="8–10\nKeren"
+                        android:textColor="#2E5C8A"
+                        android:textSize="11sp"/>
+
+                </RadioGroup>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SKOR (1–10)"
+                    android:textColor="#6A93BE"
+                    android:textSize="10sp"
+                    android:layout_marginTop="8dp"/>
+
+                <EditText
+                    android:id="@+id/etSkor"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Contoh: 9"
+                    android:inputType="number"
+                    android:textColor="#1A3A5C"
+                    android:textColorHint="#A0B8D0"/>
+
+            </LinearLayout>
+
+            <!-- CARD: KESAN FILM -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_bg"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="✅  KESAN FILM"
+                    android:textColor="#2E6BA8"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp"/>
+
+                <CheckBox
+                    android:id="@+id/cbCerita"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ceritanya Menarik"
+                    android:textColor="#2E5C8A"
+                    android:buttonTint="#4A7FC1"/>
+
+                <CheckBox
+                    android:id="@+id/cbVisual"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Visual Memukau"
+                    android:textColor="#2E5C8A"
+                    android:buttonTint="#4A7FC1"/>
+
+                <CheckBox
+                    android:id="@+id/cbAnak"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Cocok untuk Anak"
+                    android:textColor="#2E5C8A"
+                    android:buttonTint="#4A7FC1"/>
+
+                <CheckBox
+                    android:id="@+id/cbRekomen"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rekomen ke Teman"
+                    android:textColor="#2E5C8A"
+                    android:buttonTint="#4A7FC1"/>
+                <CheckBox
+                    android:id="@+id/cbAktingBagus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Akting Pemain Bagus"
+                    android:textColor="#2E5C8A"
+                    android:buttonTint="#4A7FC1"/>
+
+                <CheckBox
+                    android:id="@+id/cbSoundtrack"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Soundtrack Keren"
+                    android:textColor="#2E5C8A"
+                    android:buttonTint="#4A7FC1"/>
+
+                <CheckBox
+                    android:id="@+id/cbPlotTwist"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ada Plot Twist Seru"
+                    android:textColor="#2E5C8A"
+                    android:buttonTint="#4A7FC1"/>
+
+                <CheckBox
+                    android:id="@+id/cbBikinNangis"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Bikin Baper/Nangis"
+                    android:textColor="#2E5C8A"
+                    android:buttonTint="#4A7FC1"/>
+
+                <CheckBox
+                    android:id="@+id/cbBikinTakut"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Bikin Tegang/Takut"
+                    android:textColor="#2E5C8A"
+                    android:buttonTint="#4A7FC1"/>
+
+                <CheckBox
+                    android:id="@+id/cbNonton2x"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Layak Ditonton 2x"
+                    android:textColor="#2E5C8A"
+                    android:buttonTint="#4A7FC1"/>
+
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnKirim"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/btn_primary"
+                android:text="Kirim Ulasan →"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp"/>
+
+        </LinearLayout>
+        <!-- ↑ penutup LinearLayout padding -->
+
+    </LinearLayout>
+    <!-- ↑ penutup LinearLayout utama -->
+
+</ScrollView>

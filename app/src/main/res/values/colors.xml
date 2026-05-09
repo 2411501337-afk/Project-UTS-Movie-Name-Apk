@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="pastel_blue_start">#C8DCF5</color>
+    <color name="pastel_blue_mid">#DEEAF8</color>
+    <color name="pastel_blue_end">#FFFFFF</color>
+    <color name="primary_blue">#4A7FC1</color>
+    <color name="primary_blue_dark">#1A3A5C</color>
+    <color name="card_bg">#CCE4F7</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_dark">#1A3A5C</color>
+    <color name="text_muted">#6A93BE</color>
+    <color name="badge_bg">#D0E8FF</color>
 </resources>
